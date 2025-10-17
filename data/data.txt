@@ -1,3 +1,4 @@
-100,Travel,Petrol
-80,Food,Biriyani
-10,Ticket,to Park
+2,100,Food,Bun
+2,40,Tea,With Friends
+1,1000,Salary,First
+1,100,Work,just 100

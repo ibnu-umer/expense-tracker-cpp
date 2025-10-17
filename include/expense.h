@@ -9,6 +9,7 @@ using namespace std;
 
 class Expense {
 private:
+    int type = 2;
 	double amount;
 	string category;
 	string note;

@@ -18,6 +18,6 @@ string Expense::getNote() const {
 
 string Expense::toString() const {
 	ostringstream oss;
-	oss << amount << "," << category << "," << note;
+	oss << type << "," << amount << "," << category << "," << note;
 	return oss.str();
 }
